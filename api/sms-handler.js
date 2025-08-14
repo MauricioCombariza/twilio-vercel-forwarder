@@ -31,7 +31,7 @@ export default async function handler(request, response) {
   // PASO DE VERIFICACIÓN 4: ¿El objeto del correo es correcto?
   const emailPayload = {
       from: 'Acme <onboarding@resend.dev>',
-      to: ['claritavallejo@gmail.com', 'mcombarizav@gmail.com'],
+      to: ['mcombarizav@gmail.com'],
       subject: `[TEST] Nuevo SMS Recibido de ${remitente}`,
       html: `<p>Mensaje de <strong>${remitente}</strong>:</p><pre>${cuerpoDelMensaje}</pre>`,
   };
